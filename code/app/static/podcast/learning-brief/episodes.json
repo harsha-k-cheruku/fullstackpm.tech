@@ -1,6 +1,47 @@
 {
   "episodes": [
     {
+      "id": "2026-12-02",
+      "slug": "learning-brief-2026-12-02",
+      "title": "Learning Brief \u2014 December 02, 2026",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T21:39:14",
+      "duration_seconds": 171,
+      "duration_human": "02:51",
+      "audio_url": "https://www.fullstackpm.tech/static/podcast/learning-brief/audio/2026-12-02.mp3",
+      "audio_length_bytes": 1366535,
+      "segments": {
+        "ai_news": {
+          "title": "AI & Tech Developments",
+          "points": [
+            "ZDNet \u2014 AI: AI isn\u2019t killing entry-level jobs \u2013 it\u2019s changing what employers want. Employers are looking for a specific skill in human workers, and it\u2019s not something AI can replicate.",
+            "TechCrunch \u2014 AI: Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019. The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+            "TechCrunch \u2014 AI: Perplexity caught an autonomous AI hacker trying to steal tokens. The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+            "The Verge \u2014 AI: Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do. Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera",
+            "VentureBeat \u2014 AI: Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x. Voice AI agents have long trapped developers in an uncomfortable binary: pick a fast model that stumbles over multi-step tasks, or deploy a reasoning model that leaves callers hanging in awkward silence. Read more",
+            "ZDNet \u2014 AI: Your Android\u2019s best security feature just got a big update \u2013 how to get it. With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here\u2019s what\u2019s new."
+          ],
+          "product_implications": [],
+          "word_count": 281
+        },
+        "pm_news": {
+          "title": "From Aakash Gupta \u2014 Product Growth: How Hims & Hers Uses Evals to Let AI Talk to Patients",
+          "source": "Aakash Gupta \u2014 Product Growth",
+          "content": "Today's PM news comes from Aakash Gupta \u2014 Product Growth. The story is How Hims & Hers Uses Evals to Let AI Talk to Patients. For a senior PM, the key takeaway is to watch how product decisions and strategy plays out in practice \u2014 not just the headline, but the reasoning behind it.",
+          "word_count": 52
+        },
+        "pm_learning": {
+          "title": "From Aakash Gupta \u2014 Product Growth: How Hims & Hers Uses Evals to Let AI Talk to Patients",
+          "source": "Aakash Gupta \u2014 Product Growth",
+          "content": "Today's PM learning comes from Aakash Gupta \u2014 Product Growth. The core idea is How Hims & Hers Uses Evals to Let AI Talk to Patients. What matters for a senior PM is translating the idea into a repeatable habit: define the user problem clearly, pick a metric that actually reflects value, identify the riskiest assumption, and make the next experiment small enough to learn quickly. Good PM content is rarely magic. It is usually disciplined prioritisation dressed up in nicer prose.",
+          "mental_model": "Make the next experiment small enough to learn quickly.",
+          "word_count": 90
+        }
+      },
+      "shownotes": "# Learning Brief \u2014 2026-12-02\n\n## What we covered\n- **AI news:** AI & Tech Developments\n- **PM news:** From Aakash Gupta \u2014 Product Growth: How Hims & Hers Uses Evals to Let AI Talk to Patients\n- **PM learning:** From Aakash Gupta \u2014 Product Growth: How Hims & Hers Uses Evals to Let AI Talk to Patients\n\n## Mental model\n\nMake the next experiment small enough to learn quickly.\n\n## Summary\n\nZDNet \u2014 AI: AI isn\u2019t killing entry-level jobs \u2013 it\u2019s changing what employers want. Employers are looking for a specific skill in human workers, and it\u2019s not something AI can replicate. TechCrunch \u2014 AI: Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019. The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators. TechCrunch \u2014 AI: Perplexity caught an autonomous AI hacker trying to steal tokens. The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool. The Verge \u2014 AI: Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do. Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera VentureBeat \u2014 AI: Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x. Voice AI agents have long trapped developers in an uncomfortable binary: pick a fast model that stumbles over multi-step tasks, or deploy a reasoning model that leaves callers hanging in awkward silence. Read more ZDNet \u2014 AI: Your Android\u2019s best security feature just got a big update \u2013 how to get it. With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here\u2019s what\u2019s new.\n\nToday's PM news comes from Aakash Gupta \u2014 Product Growth. The story is How Hims & Hers Uses Evals to Let AI Talk to Patients. For a senior PM, the key takeaway is to watch how product decisions and strategy plays out in practice \u2014 not just the headline, but the reasoning behind it.\n\nToday's PM learning comes from Aakash Gupta \u2014 Product Growth. The core idea is How Hims & Hers Uses Evals to Let AI Talk to Patients. What matters for a senior PM is translating the idea into a repeatable habit: define the user problem clearly, pick a metric that actually reflects value, identify the riskiest assumption, and make the next experiment small enough to learn quickly. Good PM content is rarely magic. It is usually disciplined prioritisation dressed up in nicer prose.\n",
+      "status": "complete"
+    },
+    {
       "id": "2026-12-01",
       "slug": "learning-brief-2026-12-01",
       "title": "Learning Brief \u2014 December 01, 2026",
