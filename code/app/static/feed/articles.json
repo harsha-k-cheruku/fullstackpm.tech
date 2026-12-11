@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:21:22.384035+00:00",
+  "generated_at": "2026-12-11T20:58:24.157657+00:00",
   "articles": [
     {
       "id": "2bfaefd33578768d",
@@ -640,6 +640,28 @@
       "is_dismissed": false
     },
     {
+      "id": "2facd0b0efac0786",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "display_title": "Open-Sourcing Infire: Lessons from Building an Inference Engine in Rust",
+      "excerpt": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+      "source_name": "Cloudflare Blog",
+      "source_category": "engineering",
+      "source_type": "engineering",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "fetched_at": "2026-12-11T16:02:14.247856+00:00",
+      "ai_score": 10,
+      "ai_score_reason": "practitioner(+2) | quantified(+2) | eng-primary(+1)",
+      "key_insight": null,
+      "ai_summary": null,
+      "first_principle": null,
+      "ai_insight": null,
+      "ai_article_analysis": null,
+      "ai_processed_at": "2026-12-11T18:39:47.179906+00:00",
+      "is_editors_pick": false,
+      "is_dismissed": false
+    },
+    {
       "id": "8105184611e3739c",
       "url": "https://medium.com/airbnb-engineering/when-history-fails-you-borrow-from-geography-915a72b91b5c?source=rss----53c7c27702d5---4",
       "title": "When history fails you, borrow from geography",
@@ -658,28 +680,6 @@
       "ai_insight": null,
       "ai_article_analysis": "THE PRODUCT PROBLEM  \nAirbnb faced a significant challenge in forecasting travel demand during the post-COVID recovery period. Traditional forecasting models, which relied heavily on historical data, were rendered ineffective due to the unprecedented and asynchronous nature of market recoveries. The business needed accurate corridor-level forecasts to strategically manage resources and meet fluctuating demand. Without reliable projections, Airbnb risked either overcommitting resources in low-demand areas or missing opportunities in high-demand corridors. Competitively, the company needed to maintain its market leadership by adapting quickly to the dynamic travel landscape, where competitors might capitalize on emerging demand patterns.\n\nTHE DECISION  \nThe decision was to pivot from relying solely on historical data to incorporating geographic recovery signals into forecasting models. This approach required cross-functional alignment among product managers, engineers, and operations teams to redefine the data inputs and processing methods. The tradeoff involved accepting the complexity and operational challenges of tracking asynchronous recoveries across global markets in exchange for more accurate and timely forecasts. Aligning these teams was challenging due to the need for rapid adaptation and the inherent uncertainty of the new model's effectiveness. In hindsight, this tradeoff was necessary and successful, as it allowed Airbnb to better navigate the unpredictable recovery landscape.\n\nTHE LESSON  \nThis experience underscores the importance of flexibility and creativity in PM/engineering collaboration. When traditional data sources fail, PMs must be open to innovative approaches that leverage alternative data signals. The collaboration between PMs and engineers at Airbnb highlighted the value of looking beyond conventional methods and embracing geographic insights to solve complex forecasting challenges. This case illustrates that effective product management sometimes involves redefining the problem space and being willing to explore uncharted territories, a lesson not typically emphasized in standard PM advice.",
       "ai_processed_at": "2026-07-05T19:01:50.090034+00:00",
-      "is_editors_pick": false,
-      "is_dismissed": false
-    },
-    {
-      "id": "c822106da24ffc5b",
-      "url": "https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint/",
-      "title": "Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify",
-      "display_title": "Coding Is No Longer the Constraint: Scaling Developer Experience at Spotify",
-      "excerpt": "At Code with Claude, Spotify’s chief architect shared how we make both teams and AI agents more effective. The post Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify appeared first on Spotify Engineering .",
-      "source_name": "Spotify Engineering",
-      "source_category": "engineering",
-      "source_type": "engineering",
-      "published_at": "2026-06-03T15:50:18+00:00",
-      "fetched_at": "2026-07-06T15:13:34.462230+00:00",
-      "ai_score": 9,
-      "ai_score_reason": "practitioner(+2) | case-study(+1) | eng-primary(+1)",
-      "key_insight": null,
-      "ai_summary": "When coding ceases to be the primary bottleneck, PMs typically focus on scaling team size and resources — but this shows that investing in developer experience and automation can yield exponential productivity gains without simply adding more engineers. This shift highlights a common oversight where PMs underestimate the transformative impact of tools and processes that enhance efficiency, often favoring traditional scaling methods instead.",
-      "first_principle": null,
-      "ai_insight": null,
-      "ai_article_analysis": "THE PRODUCT PROBLEM\n\nSpotify's engineering teams were facing a significant challenge: the rapid growth of their production codebase was outpacing the growth in the number of engineers. This imbalance resulted in developers spending excessive time on maintenance tasks, such as upgrading dependencies and patching vulnerabilities, rather than on innovative feature development. The traditional manual approach to these tasks was inefficient and a major source of frustration. The business needed a solution that would streamline maintenance, enhance productivity, and allow engineers to focus on creating value through new features, all while staying competitive in the fast-paced technology landscape.\n\nTHE DECISION\n\nTo address these challenges, Spotify made a strategic decision to invest in automation and AI-driven solutions. This included the development of Fleet Management and its evolution into the Honk coding agent. By automating routine maintenance tasks and leveraging AI for complex code modifications, Spotify aimed to free up developer time and reduce frustration. This decision required alignment across product management, engineering, and operations teams to ensure seamless integration and adoption. The tradeoff involved the initial investment in developing these tools and the potential risk of relying on AI for critical code changes. However, the dramatic increase in productivity and adoption rates validated the decision, demonstrating that the benefits outweighed the risks.\n\nTHE LESSON\n\nThis case highlights the transformative potential of PM and engineering collaboration when addressing systemic productivity challenges. The success of Spotify's approach underscores the importance of proactively identifying bottlenecks and being open to innovative solutions, even if they require a significant shift from traditional methods. It reveals that when PMs and engineers align on a shared vision for productivity and innovation, they can drive substantial change. This example also shows that embracing AI and automation can redefine team dynamics and unlock new levels of efficiency, a lesson that traditional PM advice often overlooks.",
-      "ai_processed_at": "2026-07-06T15:25:23.731063+00:00",
       "is_editors_pick": false,
       "is_dismissed": false
     },
